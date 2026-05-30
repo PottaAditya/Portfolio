@@ -1,0 +1,28 @@
+@import "tailwindcss";
+/* Sembunyikan scrollbar untuk Chrome, Safari, dan Opera */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sembunyikan scrollbar untuk IE, Edge, dan Firefox */
+html {
+  -ms-overflow-style: none; /* IE dan Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+@theme {
+  --animate-blob: blob 10s infinite;
+
+  @keyframes blob {
+    0%,
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(40px, -60px) scale(1.2);
+    }
+    66% {
+      transform: translate(-30px, 40px) scale(0.8);
+    }
+  }
+}
